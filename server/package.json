@@ -13,10 +13,13 @@
     "bcryptjs": "^3.0.3",
     "body-parser": "^2.2.2",
     "cors": "^2.8.5",
+    "dotenv": "^17.4.0",
     "express": "^5.2.1",
     "fabric-ca-client": "^2.2.20",
     "fabric-network": "^2.2.20",
     "ipfs-http-client": "^50.1.2",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.4.1",
     "multer": "^2.0.2"
   }
 }
